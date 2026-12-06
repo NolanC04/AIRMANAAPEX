@@ -96,3 +96,9 @@ Run one phase per request: "Execute Phase N in docs/build-phases.md." Each phase
 ## Open decision for Nolan (blocks Phase 6 scope)
 
 The 15 Nov 2026 pilot app (Claude artifact) keeps all Airman data on-device with no server. This app uses a backend. Decide: this app replaces the pilot app, or the pilot app stays as the March 2027 cohort tool and this app serves the unit side.
+
+---
+
+## Operating Model v1.0 (5 Dec 2026)
+
+This app now runs inside NolanC04/THEVANTAGE (`/airman`). The Operating Model v1.0 changes (dilemma-first modules, field sets, recall reps on day 2/7/21, peer feedback, core/open seats, Week 0, early warning, version notes, Field Manual) are built there: NolanC04/THEVANTAGE PR #11. Source of truth for the rules: the "AAPEX Operating Model v1.0" doc, https://claude.ai/artifact/V8akcPerChvfXA3nfTCFL7. Draft content for all 24 modules lives in THEVANTAGE `content/aapex/`.
